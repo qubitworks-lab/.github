@@ -2,27 +2,24 @@
 
 **Quantum Research & Engineering**
 
-QubitWorks is a collaborative research and engineering space focused on quantum computing, simulation, and the development of tools for quantum technologies.
+QubitWorks is a collaborative research and engineering organization at King Mongkut's University of Technology Thonburi (KMUTT), focused on quantum computing, simulation, and practical tools for quantum error correction.
 
-We explore ideas, develop software, and build practical tools to support research, experimentation, and reproducible scientific work.
+We aim to build modular, reproducible software and hardware-oriented workflows to support experimentation and scientific research.
 
 ## Research & Development
 
-Our interests include:
+- **Quantum Error Correction (QEC)** — Configurable codes (e.g., Surface Code, RSurface Code) and decoding techniques.
+- **Quantum Simulation** — Modular simulation toolkits with customizable noise models and CLI-first workflows.
+- **Hardware-Software Co-design** — Low-latency FPGA workflows and hardware prototyping (e.g., ZCU104).
+- **Research Software** — Extensible, well-documented tools written primarily in C++, C, and Rust.
 
-- **Quantum Computing** — Exploring quantum technologies and computational models.
-- **Quantum Error Correction** — Studying error correction methods, codes, and decoding techniques.
-- **Quantum Simulation** — Developing tools and simulations for investigating quantum systems.
-- **Research Software** — Building modular, extensible, and reproducible research tools.
+## Current Projects
 
-## Projects
+- **Modular QEC Simulator Toolkit** *(Active)* — Configurable simulation framework supporting multiple codes, decoders, and noise models with compatibility validation.
+- **FPGA Hardware Implementation** *(Active)* — Hardware-accelerated QEC workflows targeting Xilinx ZCU104.
 
-Our repositories contain research software, experimental implementations, documentation, and tools developed through our projects.
-
-Explore the repositories to learn more about our work.
+*(Note: Several core repositories are currently private during active thesis development. Access can be granted upon request.)*
 
 ## Collaboration
 
-QubitWorks values open research, engineering collaboration, and knowledge sharing.
-
-We welcome discussions and contributions that support our research and development activities.
+We welcome discussions, feedback, and collaboration in quantum engineering and open research software.
